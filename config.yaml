@@ -1,0 +1,27 @@
+# Knowledge base data root directory, relative to project root
+knowledge_base_dir: ./data/knowledge_bases
+
+# HuggingFace model ID
+embedding_model: BAAI/bge-m3
+
+# Model cache directory, null means use system default HuggingFace cache
+model_cache_dir: null
+
+# macOS Apple Silicon MPS acceleration
+# Auto-detects torch.backends.mps.is_available() before enabling, falls back to CPU if not supported
+enable_mps: false
+
+# Embedding batch size when building index
+embedding_batch_size: 32
+
+# Chunk target size (token count, approximated by whitespace splitting)
+chunk_size: 400
+
+# Chunk overlap size (token count), prevents entries from being cut at boundaries
+chunk_overlap: 50
+
+# XLSX rows per batch (excluding header)
+xlsx_batch_rows: 20
+
+# search_documents default return count
+default_top_k: 5
